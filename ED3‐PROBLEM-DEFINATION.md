@@ -1,7 +1,7 @@
 NEED STATEMENT:WALL PAINTING CONSTRUCTION BOT
 
 3.1 Questions and answer
-<img width="1051" height="525" alt="Screenshot 2026-10-08 183839" src="https://github.com/user-attachments/assets/de02819e-b51e-4c48-b990-7e437929cd92" />
+<img width="1091" height="752" alt="Screenshot 2026-10-08 205438" src="https://github.com/user-attachments/assets/75ae2799-cec9-4311-bda5-957299091c0b" />
 
 3.2
 <img width="583" height="790" alt="Screenshot 2026-10-08 192221" src="https://github.com/user-attachments/assets/21060030-d47f-45d8-ac04-f07844c8c543" />
