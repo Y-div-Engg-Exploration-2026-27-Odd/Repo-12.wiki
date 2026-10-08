@@ -9,6 +9,7 @@ NEED STATEMENT:WALL PAINTING CONSTRUCTION BOT
   
 3.3 IDENTIFYING CLIENTS OBJECTIVES 
 
+<img width="333" height="549" alt="Screenshot 2026-10-08 190003" src="https://github.com/user-attachments/assets/de28513c-9524-4504-8e5d-21bf661e6877" />
 
 
 Problem definition version1.1
