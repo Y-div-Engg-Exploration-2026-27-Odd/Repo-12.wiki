@@ -1,6 +1,9 @@
 NEED STATEMENT:WALL PAINTING CONSTRUCTION BOT
 
 
+![alt](url)
+
+
   3.1
    QUESTIONS                                                                 ANSWERS
 What is the approximate project budget	between                              4000 to 4500
@@ -38,5 +41,4 @@ OBJECTIVES
 .Reduce paint timing
 
 Problem definition version1.1
-Design a wall painting robot that can automatically paint walls with uniform coating while reducing manual effort and painting
-
+Design a wall painting robot that can automatically paint walls with uniform coating while reducing manual effort and painting<img width="1051" height="525" alt="Screenshot 2026-10-08 183839" src="https://github.com/user-attachments/assets/de02819e-b51e-4c48-b990-7e437929cd92" />
