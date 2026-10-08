@@ -1,7 +1,8 @@
+[text](url)
 
 
-
-<img width="887" height="763" alt="Screenshot 2026-10-08 190951" src="https://github.com/user-attachments/assets/cfe0ef69-f227-4873-83e7-798b0754ba92" />
+<img width="887" height="763" alt="Screenshot 2026-10-08 190951" src="https://github.com/user-attachments/assets/cfe0ef69-f227-4873-83e7-798b0754ba92" />[China Robot Jet T1 Demo on YouTube](https://www.youtube.com/watch?v=nPOeB-_vStA)
+[What is Wall Printing Breakdown on YouTube](https://www.youtube.com/watch?v=hd3UFHCs-zw)
 <img width="896" height="437" alt="Screenshot 2026-10-08 191012" src="https://github.com/user-attachments/assets/bfa26fc4-f9ed-484a-9628-c6263c082642" />
 
 #Essential Application Methods
