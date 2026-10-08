@@ -1,4 +1,8 @@
 
+
+
+<img width="887" height="763" alt="Screenshot 2026-10-08 190951" src="https://github.com/user-attachments/assets/cfe0ef69-f227-4873-83e7-798b0754ba92" />
+
 #Essential Application Methods
 
 • The "W" or "M" Roller Technique: Roll paint in a "W" or "M" shape on the wall to spread excess paint evenly, then fill it in with vertical strokes from top to bottom.
