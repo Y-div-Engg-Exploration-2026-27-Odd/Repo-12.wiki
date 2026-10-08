@@ -9,8 +9,7 @@ NEED STATEMENT:WALL PAINTING CONSTRUCTION BOT
   
 3.3 IDENTIFYING CLIENTS OBJECTIVES 
 
-OBJECTIVES
-.Reduce paint timing
+
 
 Problem definition version1.1
 Design a wall painting robot that can automatically paint walls with uniform coating while reducing manual effort and painting
