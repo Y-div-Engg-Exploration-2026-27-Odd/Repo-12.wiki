@@ -5,6 +5,9 @@
 [What is Wall Printing Breakdown on YouTube](https://www.youtube.com/watch?v=hd3UFHCs-zw)
 <img width="896" height="437" alt="Screenshot 2026-10-08 191012" src="https://github.com/user-attachments/assets/bfa26fc4-f9ed-484a-9628-c6263c082642" />
 
+<img width="1073" height="640" alt="Screenshot 2026-10-08 212758" src="https://github.com/user-attachments/assets/3ee3c76c-0b11-4706-ae53-aae1152589a4" />
+
+
 #Essential Application Methods
 
 • The "W" or "M" Roller Technique: Roll paint in a "W" or "M" shape on the wall to spread excess paint evenly, then fill it in with vertical strokes from top to bottom.
