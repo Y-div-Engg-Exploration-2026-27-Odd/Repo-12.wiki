@@ -10,4 +10,7 @@
 
 <img width="1021" height="705" alt="Screenshot 2026-10-08 211459" src="https://github.com/user-attachments/assets/7d21f34c-ef40-426a-a8ca-e5a3da21c588" />
 
+4.4 GENERATED CONSEPTS
+
+
 
