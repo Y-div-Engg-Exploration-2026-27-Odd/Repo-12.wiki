@@ -6,6 +6,14 @@
 <img width="896" height="437" alt="Screenshot 2026-10-08 191012" src="https://github.com/user-attachments/assets/bfa26fc4-f9ed-484a-9628-c6263c082642" />
 
 <img width="1073" height="640" alt="Screenshot 2026-10-08 212758" src="https://github.com/user-attachments/assets/3ee3c76c-0b11-4706-ae53-aae1152589a4" />
+<img width="957" height="691" alt="Screenshot 2026-10-08 212825" src="https://github.com/user-attachments/assets/f92d7449-1c86-48a9-9d7b-783074e24429" />
+<img width="892" height="740" alt="Screenshot 2026-10-08 212839" src="https://github.com/user-attachments/assets/c1a2edd6-19be-4b6b-bec0-7689146193aa" />
+<img width="917" height="787" alt="Screenshot 2026-10-08 212857" src="https://github.com/user-attachments/assets/9b3ae9fb-5649-4337-afb5-62ef34c682d3" />
+<img width="983" height="726" alt="Screenshot 2026-10-08 212918" src="https://github.com/user-attachments/assets/69853786-aee5-4dfd-a500-fcf00b022b00" />
+<img width="837" height="757" alt="Screenshot 2026-10-08 212934" src="https://github.com/user-attachments/assets/9afcd1ae-fd80-4e91-9ac8-7e1e51d29e84" />
+<img width="938" height="745" alt="Screenshot 2026-10-08 212947" src="https://github.com/user-attachments/assets/ebf59d27-0f35-4cc0-99be-0b806d40f3ea" />
+<img width="1091" height="218" alt="Screenshot 2026-10-08 212956" src="https://github.com/user-attachments/assets/c36f2d02-3ff2-44cf-b58b-e231918f712d" />
+
 
 
 #Essential Application Methods
