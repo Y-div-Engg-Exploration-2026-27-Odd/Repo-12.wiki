@@ -15,5 +15,6 @@ Problem definition version1.1
 Design a wall painting robot that can automatically paint walls with uniform coating while reducing manual effort and painting
  
 3.4 identifying constraints
+
 <img width="356" height="544" alt="Screenshot 2026-10-08 194211" src="https://github.com/user-attachments/assets/5607643a-39d6-462e-9788-ca23ab3233e3" />
 
