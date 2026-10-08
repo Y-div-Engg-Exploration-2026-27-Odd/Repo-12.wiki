@@ -20,6 +20,8 @@ Design a wall painting robot that can automatically paint walls with uniform coa
 
 PROBLEM DEFINATION VERSION 1.2
 Design a low-cast,battery-operated wall painting robot that can paint walls uniformaly while operating safely within size weight and budget limits 
+
+
 3.5 Establish functions
 
 
