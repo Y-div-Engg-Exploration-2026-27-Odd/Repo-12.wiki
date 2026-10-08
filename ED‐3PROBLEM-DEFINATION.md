@@ -19,13 +19,16 @@ Design a wall painting robot that can automatically paint walls with uniform coa
 <img width="356" height="544" alt="Screenshot 2026-10-08 194211" src="https://github.com/user-attachments/assets/5607643a-39d6-462e-9788-ca23ab3233e3" />
 
 PROBLEM DEFINATION VERSION 1.2
-Design a low-cast,battery-operated wall painting robot that can paint walls uniformaly while operating safely within size weight and budget limits 
+Design a low-cost, battery-operated wall painting robot that can paint walls uniformally while operating safely within size weight and budget limits 
 
 
 3.5 Establish functions
 
 
 <img width="211" height="543" alt="Screenshot 2026-10-08 190003" src="https://github.com/user-attachments/assets/4c834779-9ad3-4778-853a-c385a0a9eec6" />
+
+PROBLEM DEFINATION VERSION 1.3
+Design an autonoumus wall painting construction bot that can move along walls apply paint uniformly detect obstacles and operate safely with low cost low power consumption and minimum human intervention.
 
 
 
