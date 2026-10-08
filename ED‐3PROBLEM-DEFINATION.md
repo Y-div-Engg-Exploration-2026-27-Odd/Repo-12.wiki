@@ -13,3 +13,5 @@ NEED STATEMENT:WALL PAINTING CONSTRUCTION BOT
 
 Problem definition version1.1
 Design a wall painting robot that can automatically paint walls with uniform coating while reducing manual effort and painting
+ 
+3.4 identifying constraints
