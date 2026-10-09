@@ -709,10 +709,10 @@ a:visited, span.MsoHyperlinkFollowed
 	margin-bottom:8.0pt;
 	line-height:115%;}
 @page WordSection1
-	{size:595.3pt 841.9pt;
+	{size:612.0pt 792.0pt;
 	margin:72.0pt 72.0pt 72.0pt 72.0pt;
-	mso-header-margin:35.4pt;
-	mso-footer-margin:35.4pt;
+	mso-header-margin:36.0pt;
+	mso-footer-margin:36.0pt;
 	mso-paper-source:0;}
 div.WordSection1
 	{page:WordSection1;}
@@ -775,8 +775,6 @@ No. | Question | Information gathered | Related video link
 18 | What is the development time? | Two weeks | Arduino robot assembly
 
 
-
-<p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
 <!--EndFragment-->
 </body>
