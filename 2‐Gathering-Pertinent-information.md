@@ -1,4 +1,4 @@
-<html xmlns:o="urn:schemas-microsoft-com:office:office"
+ xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:w="urn:schemas-microsoft-com:office:word"
 xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
 xmlns="http://www.w3.org/TR/REC-html40">
@@ -815,4 +815,4 @@ No.	Question	Information gathered	Related video link
 
 17	What should the final finish be?	Smooth and uniform paint coverage	[Wall painting robot demonstration](https://www.youtube.com/results?search_query=wall+painting+robot+demonstration)
 
-18	What is the development time?	Two weeks	[Arduino robot assembly](https://www.youtube.com/results?search_query=Arduino+robot+assembly+tutorial)
+18	What is the development time?	Two weeks	[Arduino robot assembly](https://www.youtube.com/results?search_query=Arduino+robot+assembly+tutorial)[text](url)
