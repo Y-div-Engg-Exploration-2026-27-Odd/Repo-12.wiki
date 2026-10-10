@@ -1,15 +1,14 @@
 NEED STATEMENT:WALL PAINTING CONSTRUCTION BOT
-
-3.1 Questions and answer
-<img width="1091" height="752" alt="Screenshot 2026-10-08 205438" src="https://github.com/user-attachments/assets/75ae2799-cec9-4311-bda5-957299091c0b" />
-<img width="1115" height="724" alt="Screenshot 2026-10-08 205502" src="https://github.com/user-attachments/assets/26b443d8-8900-4089-8f6f-8e1fd5889de9" />
-<img width="1154" height="386" alt="Screenshot 2026-10-08 205521" src="https://github.com/user-attachments/assets/fd4531a8-2dfc-4f68-a95b-3013daf5d07b" />
+3.1 QUESTIONS AND ANSWER
+<img width="1111" height="514" alt="Screenshot 2026-10-10 154458" src="https://github.com/user-attachments/assets/457a49cb-cd6c-4c88-9875-95466641ab80" />
+3.2 BASIC SURVEY AND REQUIREMENTS
 
 
 
-3.2
-<img width="583" height="790" alt="Screenshot 2026-10-08 192221" src="https://github.com/user-attachments/assets/21060030-d47f-45d8-ac04-f07844c8c543" />
-  
+
+
+
+
 3.3 IDENTIFYING CLIENTS OBJECTIVES 
 
 <img width="333" height="549" alt="Screenshot 2026-10-08 190003" src="https://github.com/user-attachments/assets/de28513c-9524-4504-8e5d-21bf661e6877" />
