@@ -12,6 +12,8 @@
 <img width="1264" height="268" alt="Screenshot 2026-10-10 161845" src="https://github.com/user-attachments/assets/6b2b9ae9-fb1e-44e7-a951-98509c0ac7de" />
 
 4.4 GENERATED CONSEPTS
+DESIGN 1
+<img width="1554" height="1084" alt="WhatsApp Image 2026-10-10 at 16 22 06" src="https://github.com/user-attachments/assets/46bb5c47-8fbd-4a23-937f-aade4cc1b6d9" />
 
 
 
