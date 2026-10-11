@@ -13,7 +13,13 @@
 
 4.4 GENERATED CONSEPTS
 DESIGN 1
-<img width="1554" height="1084" alt="WhatsApp Image 2026-10-10 at 16 22 06" src="https://github.com/user-attachments/assets/46bb5c47-8fbd-4a23-937f-aade4cc1b6d9" />
+<img width="1422" height="1143" alt="sneha image" src="https://github.com/user-attachments/assets/6e7c1949-366e-4f4a-8aae-dfc499a81ecb" />
+
+DESIGN 2
+<img width="1342" height="1115" alt="WhatsApp Image 2026-10-10 at 16 22 06" src="https://github.com/user-attachments/assets/176d1a1e-55a8-4f14-a11a-b2e4193e1123" />
+
+DESIGN 3
+
 
 
 
