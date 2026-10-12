@@ -10,6 +10,9 @@ PUGH CHART ANALYSIS
 5.2 selected design 
 
 
+<img width="1599" height="1200" alt="sneha image" src="https://github.com/user-attachments/assets/a9863953-81ec-4a5b-b910-adf76dcba9ac" />
+
+
 
 5.3 Product architectuer
 
@@ -26,7 +29,10 @@ PUGH CHART ANALYSIS
  <img width="1439" height="314" alt="Screenshot 2026-10-12 220314" src="https://github.com/user-attachments/assets/414463ba-b3f3-45ed-af7f-e43764e59a6e" />
 
  5.5.2 SUBSYSTEM INTERACTION TABEL
- 
+  
+<img width="1536" height="1024" alt="WhatsApp Image 2026-10-12 at 22 27 24" src="https://github.com/user-attachments/assets/d73a2609-6085-41e7-8f68-c66e93550fcf" />
+
+
  
 
 
