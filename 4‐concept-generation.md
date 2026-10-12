@@ -21,5 +21,10 @@ DESIGN 2
 DESIGN 3
 <img width="1546" height="1600" alt="image" src="https://github.com/user-attachments/assets/b6effddb-cb1c-44c8-9f14-f82cf693ed9e" />
 
+DESIGN 4
+
+<img width="491" height="677" alt="Screenshot 2026-10-12 225400" src="https://github.com/user-attachments/assets/b9980ffe-66e7-4ef0-bccf-a97aa36fb392" />
+
+
 
 
