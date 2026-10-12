@@ -25,6 +25,10 @@ PUGH CHART ANALYSIS
 
  <img width="1439" height="314" alt="Screenshot 2026-10-12 220314" src="https://github.com/user-attachments/assets/414463ba-b3f3-45ed-af7f-e43764e59a6e" />
 
+ 5.5.2 SUBSYSTEM INTERACTION TABEL
+ 
+ 
+
 
 
 
