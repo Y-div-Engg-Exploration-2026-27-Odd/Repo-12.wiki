@@ -5,7 +5,14 @@ PUGH CHART ANALYSIS
 
 5.1 Justification for given score
 
-<img width="1346" height="573" alt="Screenshot 2026-10-12 210624" src="https://github.com/user-attachments/assets/fa77d41b-659f-4724-b382-01a438844c02" />
+<img width="1444" height="598" alt="Screenshot 2026-10-12 214036" src="https://github.com/user-attachments/assets/bbc59758-e944-47e2-8046-18e90ba75f41" />
+
+5.2 selected design 
+
+
+
+5.3product architectuer
+
 
 
 
