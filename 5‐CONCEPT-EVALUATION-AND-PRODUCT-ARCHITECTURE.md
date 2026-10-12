@@ -11,7 +11,19 @@ PUGH CHART ANALYSIS
 
 
 
-5.3product architectuer
+5.3 Product architectuer
+
+<img width="1536" height="1024" alt="Wall Painting Robot Architecture Diagram" src="https://github.com/user-attachments/assets/7e98150c-c965-4463-8a5e-2d785e005b64" />
+
+5.4 FUNCTION CLUSTERING
+
+<img width="1536" height="1024" alt="Wall Painting Prototype Function Clusters" src="https://github.com/user-attachments/assets/0aa55018-a959-426c-914d-c4a3ed17d85f" />
+
+5.5 INTERACTION BETWEEN SUBSYSTEM 
+
+ 5.5.1 SUBSYSTEM INTERACTION TABEL
+
+ <img width="1439" height="314" alt="Screenshot 2026-10-12 220314" src="https://github.com/user-attachments/assets/414463ba-b3f3-45ed-af7f-e43764e59a6e" />
 
 
 
