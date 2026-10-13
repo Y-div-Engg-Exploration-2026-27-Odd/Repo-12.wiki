@@ -5,7 +5,8 @@
 
 4.2 FUNCTION TREE
  
-<img width="890" height="504" alt="Screenshot 2026-10-08 210827" src="https://github.com/user-attachments/assets/0dc7658f-2f81-4031-9ffe-d1b81d845ca6" />
+<img width="1600" height="900" alt="WhatsApp Image 2026-10-13 at 16 33 23" src="https://github.com/user-attachments/assets/73edefcf-bf1c-4b15-88ba-fa9888117fd0" />
+
 
 4.3 Morphological chart
 
