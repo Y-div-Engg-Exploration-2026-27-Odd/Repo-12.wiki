@@ -15,14 +15,14 @@ NEED STATEMENT:WALL PAINTING CONSTRUCTION BOT
 
 
 Problem definition version1.1
-Design a wall painting robot that can automatically paint walls with uniform coating while reducing manual effort and painting
+TO DESIGN AND DEVELOP AN AUTOMATIC WALL PAINTING CONSTRUCTION BOT THAT PAINTS WALLS SMOOTHLY UNIFORMLY AND EFFICENTLY WHILE REDUCING MANUAL EFFORT AND PAINTING TIME
  
 3.4 identifying constraints
 
 <img width="356" height="544" alt="Screenshot 2026-10-08 194211" src="https://github.com/user-attachments/assets/5607643a-39d6-462e-9788-ca23ab3233e3" />
 
 PROBLEM DEFINATION VERSION 1.2
-Design a low-cost, battery-operated wall painting robot that can paint walls uniformally while operating safely within size weight and budget limits 
+TO DEVELOP AN AUTOMATIC WALL PAINTING BOT THAT PROVIDES UNIFORM PAINTING DETECTS THE WALL AND MAINTAINS STABEL CONTACT WITH THE WALL SUBJECT TO LIMITIATIONS IN COST SIZE WEIGHT POWER SUPPLY DEVELOPMENT TIME AND PAINT STORAGE CAPACITY 
 
 
 3.5 Establish functions
@@ -31,7 +31,7 @@ Design a low-cost, battery-operated wall painting robot that can paint walls uni
 <img width="211" height="543" alt="Screenshot 2026-10-08 190003" src="https://github.com/user-attachments/assets/4c834779-9ad3-4778-853a-c385a0a9eec6" />
 
 PROBLEM DEFINATION VERSION 1.3
-Design an autonoumus wall painting construction bot that can move along walls apply paint uniformly detect obstacles and operate safely with low cost low power consumption and minimum human intervention.
+TO DESIGN AND DEVELOP AN ARDUINO UNO BASED AUTOMATIC WALL PAINTING CONSTRUCTION BOT THAT DETECTS THE WALL MAINTAINS STABEL CONTACT WITH THE WALL AND APPLIES PAINT UNIFORMALY USING A MOTORIZED ROLLER THE SYSTEM SHOULD REDUCE HUMAN EFFORT PAINTING TIME AND PAINT WASTAGE WHILE SATISFYING CONSTRAINTS RELATED TO BUDGET DIMENSION WEIGHT POWER SUPPLY PAINT CAPACITY SAFETY AND DEVELOPMENT TIME
 
 
 
