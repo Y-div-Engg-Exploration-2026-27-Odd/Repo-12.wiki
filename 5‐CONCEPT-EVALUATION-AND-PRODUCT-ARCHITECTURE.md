@@ -35,6 +35,9 @@
 
 5.5.3 INTERACTION TABEL 
 
+<img width="1147" height="684" alt="Screenshot 2026-10-13 124223" src="https://github.com/user-attachments/assets/162e2954-b1b2-4899-94bb-06f70b28f98e" />
+
+
 
  
 
