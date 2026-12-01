@@ -20,7 +20,8 @@
 
 5.4 FUNCTION CLUSTERING
 
-<img width="1536" height="1024" alt="Wall Painting Prototype Function Clusters" src="https://github.com/user-attachments/assets/0aa55018-a959-426c-914d-c4a3ed17d85f" />
+<img width="890" height="504" alt="Screenshot 2026-10-08 210827" src="https://github.com/user-attachments/assets/86d6898b-ebb0-4ed1-83c3-81ca4bcc027a" />
+
 
 5.5 INTERACTION BETWEEN SUBSYSTEM 
 
